@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE 书架 SYSTEM 'a.dtd'>
+<书架>
+    <书>
+        <书名>Java编程思想</书名>
+        <作者>Bruce Eckel</作者>
+        <价格>7.8</价格>
+    </书>
+    <书>
+        <书名>Effective Java</书名>
+        <作者>Joshua Bloch</作者>
+        <价格>39.9</价格>
+    </书>
+</书架>
